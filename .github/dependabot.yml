@@ -1,0 +1,10 @@
+# Dependabot version updates.  The OCaml dependencies (opam) are not supported
+# by Dependabot, so only the actions used by the workflows are kept up to date.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/" # Location of the workflows in .github/workflows
+    schedule:
+      interval: "monthly"
+    cooldown:
+      default-days: 2
